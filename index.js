@@ -65,6 +65,10 @@ function initDatabase() {
 app.post('/webhook/mocha', async (req, res) => {
   try {
     const { userPreferences, resultsUrl, userId } = req.body;
+    // Validate resultsUrl
+    if (!resultsUrl || typeof resultsUrl !== 'string' || !resultsUrl.startsWith('http')) {
+      return res.status(400).json({ error: 'Invalid or missing resultsUrl' });
+    }
 
     // GPT #1: Convert preferences to taste fingerprint
     const fingerprint = await generateTasteFingerprint(userPreferences);
