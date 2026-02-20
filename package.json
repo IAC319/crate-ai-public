@@ -1,0 +1,29 @@
+{
+  "name": "crate-ai-backend",
+  "version": "1.0.0",
+  "description": "Node.js backend for music recommendation API replacing Make.com",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "music",
+    "recommendation",
+    "api",
+    "gpt",
+    "discogs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^17.3.1",
+    "express": "^4.18.2",
+    "openai": "^4.0.0",
+    "sqlite3": "^5.1.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
